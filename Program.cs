@@ -553,8 +553,54 @@ for (int i = 1; i <= numeros; i++){
 */
 
 /* Escribe un programa que solicite al usuario un número entero positivo e imprima todos los
-números pares desde 1 hasta ese número usando un ciclo for. */
+números pares desde 1 hasta ese número usando un ciclo for. 
 
 Console.Write("Ingrese un entero positivo: ");
 int entero = int.Parse(Console.ReadLine());
+
+for (int i = 1; i <= entero;i++)
+{
+    if (i % 2 == 0)
+    {
+        Console.WriteLine(i);
+    }
+}
+
+*/
+
+/* Escribe un programa que pida al usuario un número entero positivo e imprima la tabla de
+multiplicar de ese número del 1 al 10 usando un ciclo for. 
+
+Console.Write("Ingrese un entero positivo: ");
+int entero = int.Parse(Console.ReadLine());
+
+for (int i = 1; i < 11; i++)
+{
+    Console.WriteLine($"{entero} x {i} = {entero * i}");
+}
+*/
+
+/* Escribe un programa que genere un número aleatorio entre 1 y 100. Pídele al usuario que
+adivine el número. Muestra un mensaje indicando si el número ingresado es demasiado
+alto, demasiado bajo o correcto. Continúa pidiendo al usuario que adivine hasta que
+adivine correctamente usando un ciclo do-while. */
+
+Random random = new Random();
+
+int numeroAeleatorio = random.Next(1, 100);
+
+Console.Write("Intenta adivinar el numero: ");
+int numero = int.Parse(Console.ReadLine());
+
+do
+{
+    Console.Write("Intenta adivinar el numero: ");
+    if (numero > numeroAeleatorio)
+    {
+        Console.WriteLine("Demasiado alto");
+    }
+    
+
+
+} while (numero != numeroAeleatorio);
 
