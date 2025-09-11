@@ -1,6 +1,7 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
 using System.Globalization;
+using System.Runtime.Serialization.Formatters;
 /* Escribe un programa que imprima “¡Hola, mundo!" en la consola
 Console.WriteLine("Hello, World!"); */
 
@@ -583,24 +584,91 @@ for (int i = 1; i < 11; i++)
 /* Escribe un programa que genere un número aleatorio entre 1 y 100. Pídele al usuario que
 adivine el número. Muestra un mensaje indicando si el número ingresado es demasiado
 alto, demasiado bajo o correcto. Continúa pidiendo al usuario que adivine hasta que
-adivine correctamente usando un ciclo do-while. */
+adivine correctamente usando un ciclo do-while. 
 
 Random random = new Random();
 
-int numeroAeleatorio = random.Next(1, 100);
-
-Console.Write("Intenta adivinar el numero: ");
-int numero = int.Parse(Console.ReadLine());
+int numeroAeleatorio = random.Next(1, 101);
+int numero;
 
 do
 {
     Console.Write("Intenta adivinar el numero: ");
+    numero = int.Parse(Console.ReadLine());
     if (numero > numeroAeleatorio)
     {
         Console.WriteLine("Demasiado alto");
     }
-    
-
-
+    else if (numero < numeroAeleatorio)
+    {
+        Console.WriteLine("Demasiado bajo");
+    }
 } while (numero != numeroAeleatorio);
+    Console.WriteLine("Correcto");
+*/
 
+/* Escribe un programa que solicite al usuario un número entero positivo e imprima todos los
+números impares desde ese número hasta 1 usando un ciclo while.
+
+Console.Write("Ingrese un entero positivo: ");
+int entero = int.Parse(Console.ReadLine());
+
+while (entero >= 1)
+{
+    if (entero % 2 != 0)
+    {
+        Console.WriteLine(entero);
+    }
+    entero--;
+}
+*/
+
+/* Escribe un programa que solicite al usuario una contraseña. Si la contraseña ingresada no
+es "secreta", sigue pidiendo al usuario que ingrese la contraseña hasta que sea correcta
+usando un ciclo while. 
+
+Console.Write("Ingrese una password: ");
+string password = Console.ReadLine();
+while (password != "secreta")
+{
+    Console.WriteLine("Contraseña incorrecta, intente nuevamente");
+    Console.Write("Ingrese una password: ");
+    password = Console.ReadLine();
+   
+} Console.WriteLine("Contraseña correcta"); */
+
+
+/* Escribe un programa que solicite al usuario un número entero positivo e imprima la
+secuencia de Fibonacci hasta ese número usando un ciclo for. 
+
+Console.Write("Ingrese un entero positivo: ");
+int entero = int.Parse(Console.ReadLine());
+
+int a = 0;
+int b = 1;
+
+for (; a < entero;)
+{
+    Console.WriteLine(a);
+    int temp = a + b;
+    a = b;                 
+    b = temp;
+}
+
+*/
+
+
+/* Escribe un programa que solicite al usuario un número entero positivo e imprima si el
+número es primo o no usando un ciclo for */
+
+Console.Write("Ingrese un entero positivo: ");
+int entero = int.Parse(Console.ReadLine());
+
+for (int i = 2; i <= entero / 2; i++)
+{
+    if (entero % i == 0)
+    {
+        Console.WriteLine("No es primo");
+        return;
+    }
+}
