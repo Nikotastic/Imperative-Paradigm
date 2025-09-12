@@ -659,7 +659,7 @@ for (; a < entero;)
 
 
 /* Escribe un programa que solicite al usuario un número entero positivo e imprima si el
-número es primo o no usando un ciclo for */
+número es primo o no usando un ciclo for 
 
 Console.Write("Ingrese un entero positivo: ");
 int entero = int.Parse(Console.ReadLine());
@@ -671,4 +671,44 @@ for (int i = 2; i <= entero / 2; i++)
         Console.WriteLine("No es primo");
         return;
     }
+} */
+
+/* Escribe un programa que solicite al usuario una palabra y luego imprima cada letra de la
+palabra en una línea separada usando un ciclo foreach. 
+
+Console.Write("Escribe una palabra: ");
+string palabra = Console.ReadLine();
+
+char[] palabraChars = palabra.ToCharArray();
+
+foreach (char letra in palabraChars)
+{
+    Console.WriteLine(letra); // Salto de línea después de cada letra
 }
+
+*/
+
+/* Escribe un programa que solicite al usuario un número entero positivo e imprima la suma
+de todos los números desde 1 hasta ese número usando un ciclo for. 
+
+Console.Write("Ingresa un número entero positivo: ");
+int numero = int.Parse(Console.ReadLine());
+
+if (numero > 0)
+{
+    int suma = 0;
+    for (int i = 1; i <= numero; i++)
+    {
+        suma += i; 
+    }
+    Console.WriteLine($"La suma de los números desde 1 hasta {numero} es: {suma}");
+}
+else
+{
+    Console.WriteLine("Por favor, ingresa un número entero positivo.");
+}
+*/
+
+
+string text = "hello world";
+Console.WriteLine($"COntiene (\"hello \"): {text.Contains("hello")}");
